@@ -5,6 +5,7 @@ import { clinics } from '../clinic.mjs';
 import { escape, layout, pages, publicPage, treatmentPhotoFiles } from '../views.mjs';
 
 const project = fileURLToPath(new URL('../', import.meta.url));
+export const rootFiles = ['googlec7ee2068262e9024.html'];
 export const assets = [
   'style.css', 'site.js', 'matushri-logo.png', 'dr-pankaj-taneja.png', 'consultation.jpg',
   'consultation-small.jpg', 'family.jpg', 'dental-model.jpg', 'smile.jpg', 'child-brushing.jpg',
@@ -55,6 +56,7 @@ export function buildStatic(output = join(project, 'dist'), env = process.env) {
   const { html, origin, production } = renderPages(env);
   const publicAssets = join(output, 'assets');
   mkdirSync(publicAssets, { recursive: true });
+  for (const name of rootFiles) copyFileSync(join(project, 'public', name), join(output, name));
   for (const name of assets) copyFileSync(join(project, 'public', name), join(publicAssets, name));
   for (const [path, content] of Object.entries(html)) {
     const directory = join(output, path.slice(1));
