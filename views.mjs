@@ -84,6 +84,7 @@ export function layout(ctx, body, { title, description, privatePage = false } = 
       <nav aria-label="Patient links"><strong>Patients</strong><a href="/patient-guide">Patient guide</a><a href="/faqs">FAQs</a><a href="/book">Arrange an appointment</a></nav>
       <nav aria-label="Clinic links"><strong>Clinic</strong><a href="/locations">Find a clinic</a><a href="/contact">Contact us</a><a href="/privacy">Privacy and external links</a><a href="/privacy#photo-credits">Photo credits</a></nav>
     </div></footer>
+    <script src="https://widget.kriyaos.page/widget/loader.js" data-org="org_JpnlldpIIxkR5m7mRZaKJg" data-channel="chn_rRRwqsD-uAvdY0o1syLIpA" async></script>
     </body></html>`;
 }
 
