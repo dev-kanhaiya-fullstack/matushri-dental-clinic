@@ -66,6 +66,7 @@ export function layout(ctx, body, { title, description, privatePage = false } = 
   const canonical = origin + (path === '/' ? path : path + '/');
   return `<!doctype html><html lang="en-IN"><head>
     <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="google-site-verification" content="GC77Yb5o5msFFEHqceQDEbnoe6WHTlG7wKpeK22-c2E" />
     <title>${escape(fullTitle)}</title><meta name="description" content="${escape(description ?? pageDescription ?? 'Matushri Dental Care, Lucknow.')}">
     ${indexable ? `<link rel="canonical" href="${escape(canonical)}"><meta property="og:title" content="${escape(fullTitle)}"><meta property="og:description" content="${escape(description ?? pageDescription)}"><meta property="og:url" content="${escape(canonical)}"><meta property="og:image" content="${escape(origin)}/assets/consultation.jpg">` : '<meta name="robots" content="noindex,nofollow">'}
     <link rel="icon" href="/assets/matushri-logo.png"><link rel="stylesheet" href="/assets/style.css">
